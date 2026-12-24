@@ -4,7 +4,7 @@ name: BTL Question 7568 to Google Sheets
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 8 * * *"
+    - cron: "15 8 * * *"
       timezone: "Asia/Kolkata"
 
 permissions:
