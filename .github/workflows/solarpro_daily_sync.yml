@@ -3,7 +3,7 @@ name: Solarpro Question 7576 to Google Sheets
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 8 * * *"
+    - cron: "30 7 * * *"
       timezone: "Asia/Kolkata"
 
 permissions:
